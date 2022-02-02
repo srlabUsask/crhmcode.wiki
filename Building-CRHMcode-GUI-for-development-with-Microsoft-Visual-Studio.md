@@ -1,4 +1,4 @@
-# Building CRHM Visual Studio GUI
+# Building CRHMcode GUI with Microsoft Visual Studio
 
 1. Clone the git repository.
 2. Initialize git submodules.
