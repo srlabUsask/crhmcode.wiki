@@ -1,4 +1,4 @@
-###  Building CRHMcode gcc
+###  Building CRHMcode GCC
 
 #### Ubuntu and Linux Variants:
 1. Checkout desired branch from this repository.
