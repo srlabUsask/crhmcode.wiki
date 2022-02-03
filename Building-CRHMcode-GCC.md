@@ -1,4 +1,4 @@
-###  Building CRHM Command Line Version
+###  Building CRHMcode gcc
 
 #### Ubuntu and Linux Variants:
 1. Checkout desired branch from this repository.
