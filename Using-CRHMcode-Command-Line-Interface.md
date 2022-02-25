@@ -34,3 +34,7 @@ Specify a single character delimiter to use in the generated output. Default is 
 
 #### --obs_file_directory DIRECTORY_PATH 
 Specify a directory where the obs files for this project are found. This directory will be prepended to the obsfile names specified in the project file.
+
+#### -p UPDATE_FREQUENCY 
+Show percentage of progress towards completion during simulation run.
+UPDATE_FREQUENCY specifies after how many days to update the percentage.
