@@ -5,20 +5,16 @@
 A installation script is provided in crhmcode/crhmcode/src/install_crhm.sh when executed with super user permissions ie sudo ./install_crhm.sh it will install crhm into /usr/local and place the crhmConfig.h header in /usr/include
 
 ## Ubuntu and Linux Variants:
-1. Checkout desired branch from this repository.
+1. Checkout desired branch from this repository
 2. Download boost from https://www.boost.org/users/history/version_1_75_0.html
-3. Decompress the downloaded boost archive. 
-4. Place the boost_1_75_0 directory in crhmcode/crhmcode/src/libs directory. 
-5. Initialize the spdlog submodule by running the commands "git submodule init" and "git submodule update".
+3. Decompress the downloaded boost archive
+4. Place the boost_1_75_0 directory in crhmcode/crhmcode/src/libs directory
+5. Initialize the spdlog submodule by running the commands `git submodule init` and `git submodule update`
 6. Create a build folder at crhmcode/crhmcode/build. 
-7. Change directories to the build folder "cd crhmcode/crhmcode/build".
-8. Configure the project with CMake "cmake ../src"
-9. Build the project with CMake "sudo cmake --build ." (Super user permissions are required for the spdlog build step)
-10. The build folder will contain the crhm executable. 
-
-Alternatively, use:
-`cmake ../src -DSTAGING_DIR=.`
-to avoid requirement for superuser (for instance when compiling on COmputeCanada cluster)
+7. Change directories to the build folder `cd crhmcode/crhmcode/build`
+8. Configure the project with CMake `cmake ../src -DSTAGING_DIR=.`
+9. Build the project with CMake `cmake --build .` 
+10. The build folder will contain the crhm executable 
 
 ## Windows
 1. Install MSYS2 following the directions found here: https://www.msys2.org/#installation
