@@ -16,6 +16,10 @@ A installation script is provided in crhmcode/crhmcode/src/install_crhm.sh when 
 9. Build the project with CMake "sudo cmake --build ." (Super user permissions are required for the spdlog build step)
 10. The build folder will contain the crhm executable. 
 
+Alternatively, use:
+`cmake ../src -DSTAGING_DIR=.`
+to avoid requirement for superuser (for instance when compiling on COmputeCanada cluster)
+
 ## Windows
 1. Install MSYS2 following the directions found here: https://www.msys2.org/#installation
 2. From the start menu run "MSYS MinGW 64-bit" (You will need to "run as administrator").
