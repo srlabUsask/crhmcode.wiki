@@ -12,7 +12,7 @@ A installation script is provided in crhmcode/crhmcode/src/install_crhm.sh when 
 5. Initialize the spdlog submodule by running the commands `git submodule init` and `git submodule update`
 6. Create a build folder at crhmcode/crhmcode/build. 
 7. Change directories to the build folder `cd crhmcode/crhmcode/build`
-8. Configure the project with CMake `cmake ../src -DSTAGING_DIR=.`
+8. Configure the project with CMake `cmake ../src`
 9. Build the project with CMake `cmake --build .` 
 10. The build folder will contain the crhm executable 
 
