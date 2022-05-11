@@ -46,12 +46,14 @@
 4. Navigate to the TeeChart instalation folder.
 5. Run the command "regsvr32.exe [PATH TO]\teechart2020.ocx" replacing [PATH TO] with the location you installed TeeChart
 
-## 6: Install Boost
+## 6: Install Boost and spdlog
 
 1. Follow the tutorial here to integrate VCPKG with Visual Studio. https://vcpkg.io/en/getting-started.html
 2. Launch Command Prompt
 3. Navigate to the location of vcpkg
 4. Run the command ".\vcpkg install boost"
+5. Run the command ".\vcpkg install spdlog"
+6. Run the command ".\vcpkg integrate install"
 
 ## 7: Select configuration and build.
 
